@@ -4,7 +4,8 @@ emoji: 🌍
 colorFrom: purple
 colorTo: yellow
 sdk: streamlit
-sdk_version: 1.41.0
+sdk_version: 1.69.0
+python_version: "3.12"
 app_file: app.py
 pinned: false
 license: mit

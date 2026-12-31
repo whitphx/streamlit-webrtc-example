@@ -1,6 +1,10 @@
-opencv-python-headless
-pydub==0.25.1
-streamlit-webrtc>=0.61.3
-twilio~=9.4.3
+# pydub imports audioop, which Python 3.13 removed from the standard library.
+audioop-lts==0.2.2; python_version >= '3.13'
 matplotlib
-streamlit_session_memo
+openai[realtime]>=1.51.0
+# OpenCV 5 removed cv2.dnn.readNetFromCaffe, which the object detection demo needs.
+opencv-python-headless>=4.5.4.58,<5
+pydub==0.25.1
+streamlit-session-memo
+streamlit-webrtc>=0.79.1
+twilio~=9.4.3
